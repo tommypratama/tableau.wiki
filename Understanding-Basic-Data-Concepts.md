@@ -1,5 +1,3 @@
-# Understanding Basic Data Concepts
-
 ## Common types of data sets
 
 ### Apa itu dataset?
