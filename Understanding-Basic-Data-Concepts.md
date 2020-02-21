@@ -21,3 +21,37 @@ Anda dapat mempelajari lebih lanjut tentang berbagai jenis sumber data di bawah 
   * Tableau juga terhubung ke file spasial untuk pemetaan, seperti .kml atau .shp, dan file statistik yang dibuat dalam R.
 
 **Note** : Daftar lengkap koneksi data yang didukung dan file di Tableau [https://tabsoft.co/supp_conn](https://tabsoft.co/supp_conn)
+
+### Apa yang terjadi ketika Tableau Desktop terhubung ke dataset?
+
+Saat pengguna terhubung ke Tableau, *data fields* dalam dataset mereka secara otomatis diberi **role** dan **type**.
+
+#### Role
+* Bidang/field dapat ditugaskan ke peran Dimensi atau peran Ukur.
+* Kita akan belajar lebih banyak tentang dimensi dan ukuran dalam pelajaran selanjutnya.
+
+#### Type
+* Tipe data bidang menentukan apakah bidang tersebut, misalnya, string, integer, atau date.
+* Tipe data dapat diubah oleh pengguna jika Tableau tidak menetapkan tipe dengan tepat. Setiap perubahan disimpan dalam file sumber data Tableau (.tds) sebagai **metadata** — yang merupakan kumpulan data yang menjelaskan data lainnya.
+
+#### 1. Connect
+
+<![connect](https://raw.githubusercontent.com/tommypratama/tableau/master/images/CIUYQk_wM85zKCyr__Pj5TpGU6Mfk9zn3.png) 
+
+Setelah koneksi, Tableau membaca data dan menetapkan tipe data untuk setiap bidang (lihat kotak oranye).
+
+#### 2. Evaluate
+
+<![connect](https://raw.githubusercontent.com/tommypratama/tableau/master/images/evaluate.png) 
+
+Pengguna memverifikasi bahwa Tableau telah menetapkan tipe data dengan benar, dan mereka dapat membuat perubahan pada halaman **Data Source** jika tipe data salah. Mereka juga dapat mengganti nama bidang yang tidak jelas atau salah eja.
+
+Setiap perubahan yang dibuat di Tableau tidak ditulis ke data source asli. Perubahan sebaliknya disimpan sebagai metadata dalam file Tableau yang disebut **Data Tableau Source atau .tds**.
+
+#### 3. Analyze and Share
+
+<![connect](https://raw.githubusercontent.com/tommypratama/tableau/master/images/analyze.png) 
+
+Setelah tersambung ke data dan menyesuaikan metadata, pengguna dapat membuka **sheet** untuk mulai membuat charts, menganalisis data, dan membagikan hasilnya.
+
+> **Untuk membaca chart, Anda tidak perlu menjadi ahli dalam database atau spreadsheet. Tetapi dengan sedikit pengetahuan data, Anda akan merasa lebih nyaman di dunia data.**
