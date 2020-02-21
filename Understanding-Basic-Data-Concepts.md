@@ -223,3 +223,16 @@ Lihat video: https://elearning.tableau.com/getting-started-with-tableau-desktop/
 Jika Anda memiliki akses ke Tableau Desktop, download file zip solusi untuk mengikuti sendiri. Link: https://github.com/tommypratama/tableau/blob/master/files/aggregation-granularity-and-ratio-calculations.zip
 
 ## Bagaimana data direpresentasikan dalam Tableau
+
+Dalam bab pertama, tipe kumpulan data umum, kami belajar tentang peran data dan tipe data. Bab ini menunjukkan bagaimana mereka diwakili dalam antarmuka pengguna Tableau.
+
+Setiap field di panel Data Tableau memiliki ikon di sebelah kiri yang menunjukkan tipe data field itu. Fields diberi tipe data dan peran secara otomatis saat Anda tersambung ke data di Tableau. Anda bisa secara manual mengubah jenis di data grid atau panel data.
+
+![connect](https://raw.githubusercontent.com/tommypratama/tableau/master/images/data-pane.png)
+
+* Country, State dan City fields telah disusun dalam hierarki. Ini berguna untuk membuat drill-down dalam chart.
+* `Customer name` adalah categorical atau qualitative field. Ikon biru menandakan bahwa field adalah **discrete**. Yang berarti itu adalah data yang berisi bagian yang terpisah. Sebagian besar dimensions adalah discrete fields.
+* `Market selector` terdapat tanda seru merah, yang berarti pada field calculated ini menunjukkan masalah. Tanda seru merah dapat berarti field hilang, dalam hal ini, field calculated rusak.
+* `Ship date` memiliki ikon date field. Dates dapat berisi discrete atau continuous. Date pada gambar di atas memiliki warna biru, yang berarti adalah discrete. Jika anda membuat chart dengan menggunakan date, penting untuk memahami bagaimana Tableau memroses tanggal.
+* `Profil ratio` adalah field yang telah dihitung. Ikon hijau menandakan continuous field. Continuous berarti nilai data dalam set dapat berupa nilai apa pun dalam kisaran. Sebagian besar **measures** adalah continuous fields.
+* `Tableau-generated-fields` yang di garis orange di generate otomatis oleh Tableau.
