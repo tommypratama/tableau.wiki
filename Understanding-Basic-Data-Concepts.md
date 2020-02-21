@@ -1,4 +1,4 @@
-## Common types of data sets
+## Jenis set data yang umum
 
 ### Apa itu dataset?
 
@@ -147,3 +147,79 @@ Di Tableau, **dimensi** dan **ukuran** bergerak masuk dan keluar tampilan mengub
 * **Qualitative** adalah data field yang berisikan keanggotan, contoh: Field dengan nama `Color` memiliki anggota `red`, `yellow`, `green`, `blue`, `orange`. Namun, juga bisa perpaduan angka, `B1`, `B2` dll.
 * **Quantitative** adalah field yang berkaitan dengan data numerik.
 * **Dimensions** adalah Qualitative, sedangkan **Measures** adalah Quantitative
+
+## Apa itu a row-level record?
+
+> Memahami bagaimana menjawab pertanyaan "Apa isi dari baris data?" memberdayakan Anda untuk bertanya tentang data yang Anda temui.
+
+**"Apa isi dari baris data?" **adalah pertanyaan sederhana namun penting, dan dapat memiliki jawaban yang kompleks. Ingat data Commuter yang kami ulas dalam bab sebelumnya?
+
+![connect](https://raw.githubusercontent.com/tommypratama/tableau/master/images/Screen%20Shot%202020-02-21%20at%2018.28.55.png) 
+
+Setiap baris mencatat jumlah hari per minggu seorang komuter menggunakan moda transportasi tertentu untuk mulai bekerja, tetapi tidak termasuk banyak detail tentang perjalanan. Misalnya, kebanyakan orang melakukan dua perjalanan pulang pergi sehari jika mereka pergi bekerja, dan mereka mungkin memilih moda transportasi yang berbeda untuk masing-masing. Komuter dapat menggunakan beberapa mode dalam satu perjalanan untuk bekerja atau pulang. Kumpulan data pertama kami tidak menangkap detail itu.
+
+Bagaimana jika Anda ingin tahu:
+
+* Berapa banyak penumpang yang menggunakan beberapa moda transportasi dalam satu hari?
+* Bagaimana perjalanan pergi kerja dibandingkan dengan pulang dari kerja?
+* Berapa lama perjalanan yang berbeda berlangsung?
+* Berapa lama setiap perjalanan?
+
+Jika Anda ingin menjawab pertanyaan-pertanyaan itu, Anda perlu mengumpulkan data yang lebih rinci, seperti ini:
+
+![connect](https://raw.githubusercontent.com/tommypratama/tableau/master/images/Screen%20Shot%202020-02-21%20at%2021.57.17.png)
+
+Di dataset kedua, satu baris data lebih rinci atau **granular**, daripada di dataset pertama.
+
+### Mengapa mengetahui granularity data penting?
+
+**Data granularity** mengacu pada tingkat detail untuk sepotong data, di mana pun Anda mencari. Karena data menjadi kurang terperinci, kita dapat menggambarkannya sebagai suatu agregasi atau sebagai data yang dikumpulkan. Agregasi mengacu pada bagaimana data digabungkan. Tingkat granularitas atau agregasi dalam satu baris atau chart memengaruhi pertanyaan yang dapat kita ajukan dari data, dan penemuan yang dapat kita buat.
+
+#### Contoh Granularity
+
+**Dalam Spreadsheet**
+
+![connect](https://raw.githubusercontent.com/tommypratama/tableau/master/images/spreadsheet-data.png)
+
+Data tingkat baris dalam kumpulan data ini merekam tabrakan dari serangan satwa liar dan dirinci hingga tanggal dan waktu kejadian. **Kami akan menggambarkan data di sini sebagai lebih terperinci.**
+
+**Dalam Chart**
+
+![connect](https://raw.githubusercontent.com/tommypratama/tableau/master/images/chart-data.png)
+
+Dalam pandangan ini, serangan satwa liar digabungkan menjadi bar, mewakili semua baris data yang terkait dengan bandara tertentu (ditunjukkan oleh kode Bandara). **Kami akan menggambarkan data ini sebagai kurang terperinci.**
+
+**Bagaimana jika tidak ada dalam data?**
+
+Kemampuan Anda untuk mengeksplorasi data yang Anda miliki, dan mengajukan pertanyaan tentangnya, dapat dibatasi oleh tingkat rincian yang terkandung dalam tampilan atau sumber data itu sendiri.
+
+Jika pertanyaan Anda mencapai batas data Anda:
+
+* Naikkan masalah kualitas data dengan Data Steward Anda.
+* Mintalah juara dan sponsor untuk mempertimbangkan memperluas akses ke sumber data organisasi Anda yang lain.
+* Jelaskan pertanyaan data yang ingin Anda jelajahi dan jawab.
+* Berikan umpan balik terperinci sehingga orang lain dapat mengembangkan rencana untuk mengumpulkan data yang lebih banyak dan lebih baik.
+
+#### Bagaimana saya bisa menentukan tingkat detail yang terkandung dalam baris data ketika saya hanya memiliki akses ke visualisasi?
+
+Anda dapat memilih **mark** dalam visualisasi, lalu klik kanan untuk melihat data yang mendasarinya, jika **view's author** telah mengaktifkannya. Anda dapat melihat *row-level records* dari data di balik visualisasi, yang mana Anda dapat menentukan kedalaman detail dari kumpulan data.
+
+* Lihat link berikut untuk instruksi lengkap tentang cara melihat data yang mendasarinya dan tips lain tentang melihat grafik: https://tabsoft.co/dowithwebview
+
+## Granularity dan aggregation di Tableau
+
+Saat Anda memindahkan **dimensions** dan **measures**, masuk dan keluar dari tampilan, tingkat detail tampilan berubah.
+
+* Secara default, langkah-langkah yang ditempatkan dalam tampilan dikumpulkan oleh SUM, yang berarti bahwa data untuk field itu di semua baris digabungkan.
+
+* **Measures** juga dapat di aggregated sebagai rata-rata, median, count, atau count distinct.
+
+* **Dimensions** memecah total agregat menjadi total yang lebih kecil berdasarkan kategori.
+
+Video "Aggregation, Granularity, dan Ratio Calculations" dari Tableau menjelaskan lebih detail tentang agregasi dan granularitas data. Ini menggunakan contoh melihat rasio keuntungan dan dapat membantu Anda memahami perilaku grafik Tableau.
+
+Lihat video: https://elearning.tableau.com/getting-started-with-tableau-desktop/395503/scorm/lf7tenjqty6n
+
+Jika Anda memiliki akses ke Tableau Desktop, download file zip solusi untuk mengikuti sendiri. Link: https://github.com/tommypratama/tableau/blob/master/files/aggregation-granularity-and-ratio-calculations.zip
+
+## Bagaimana data direpresentasikan dalam Tableau
