@@ -84,3 +84,60 @@ Di Tableau, bidang kuantitatif disebut sebagai **Measures**, dan bidang kualitat
 * Dapat digunakan dalam perhitungan
 
 > **Dimensions dan measures adalah building blocks dari Tableau charts.**
+
+#### Fields di Tableau
+
+![connect](https://raw.githubusercontent.com/tommypratama/tableau/master/images/fields.png) 
+
+Ketika Tableau terhubung ke dataset ini, ia menetapkan fields ke **Dimensions** atau **Measures**.
+
+* Qualitative fields yang menggambarkan kategori data berada di bagian atas panel, di bawah **Dimensions**.
+* Quantitative fields yang mengukur kategori data ada di bagian bawah panel, di bawah **Measures**.
+
+### Bagaimana fields ini membuat visualisasi?
+
+#### Mari kita membangun grafik!
+
+Bahkan jika Anda bukan pembuat chart, sebagai konsumen Anda dapat lebih memahami produk jadi jika Anda melihat bagaimana **dimensions (qualitative)** dan **measures (quantitative)** digunakan untuk membuat visualisasi dan mengeksplorasi data.
+
+#### 1. Berapa banyak serangan satwa liar terjadi?
+
+![connect](https://raw.githubusercontent.com/tommypratama/tableau/master/images/create-viz-1.png) 
+
+Pertama, drag *quantitative field* atau *measure*, untuk mencari tahu "berapa banyak?" Kami akan menggunakan `Number of Strikes`. Perhatikan bahwa field ditampilkan di rak `Columns` berwarna hijau.
+
+Tableau membuat **long bar**, dan axis menunjukkan rentang nilai.
+
+#### 2. Berapa banyak satwa liar yang menyerang berdasarkan kategori hewan?
+
+![connect](https://raw.githubusercontent.com/tommypratama/tableau/master/images/create-viz-2.png) 
+
+Kita perlu memasukkan *qualitative fields*, atau *dimensions*, untuk lebih memahami data kita. Jika kita menambahkan dimension `Animal Category`, kita dapat melihat bahwa burung-burung membentuk sebagian besar dari serangan satwa liar.
+
+Bar tunggal terbagi menjadi empat, satu untuk setiap kategori. Bidang dimensi ditampilkan dengan warna biru saat di drag ke sheet.
+
+#### 3. Burung mana yang paling banyak menyerang binatang liar?
+
+![connect](https://raw.githubusercontent.com/tommypratama/tableau/master/images/create-viz-3.png) 
+
+Pertama, mari kita buat `Animal Category` sebagai filter, dan tambahkan bidang dimensi `Animal Species` untuk melihat lebih dekat pada setiap kategori.
+
+Untuk melihat detail lebih lanjut tentang burung secara khusus, kami memfilter tampilan untuk hanya menampilkan spesies burung.
+
+#### 4. Spesies burung mana yang dikaitkan dengan biaya tertinggi?
+
+![connect](https://raw.githubusercontent.com/tommypratama/tableau/master/images/create-viz-4.png) 
+
+Kita bisa menambahkan bidang ukuran lain, `Cost: Total $`, k3 `Color` untuk melihat spesies burung mana yang menghasilkan kecelakaan paling mahal.
+
+Sangat menarik bahwa angsa Kanada tidak terlibat dalam jumlah tertinggi dari serangan burung, tetapi menyebabkan kerusakan paling besar.
+
+#### Apa yang kami temukan?
+
+* Saat kami menambahkan lebih banyak dimensi pada tampilan, Bar tunggal yang mewakili semua serangan satwa liar diiris ke dalam kategori data yang lebih kecil.
+* Menggunakan filter memungkinkan kami untuk fokus pada subset data tertentu.
+* Kami menemukan potongan data menarik mengenai angsa (*goose*) Kanada yang mungkin harus kami ajukan lebih banyak pertanyaan.
+
+Di Tableau, **dimensi** dan **ukuran** bergerak masuk dan keluar tampilan mengubah grafik yang dihasilkan. Ini adalah cara yang berguna untuk melihat berbagai aspek data Anda, dan membantu mengungkap tren dan cerita yang memengaruhi organisasi Anda.
+
+* **Pelajari lebih lanjut** : https://tabsoft.co/dimsmeas
