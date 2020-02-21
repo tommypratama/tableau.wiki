@@ -25,7 +25,7 @@ Anda dapat mempelajari lebih lanjut tentang berbagai jenis sumber data di bawah 
 Saat pengguna terhubung ke Tableau, *data fields* dalam dataset mereka secara otomatis diberi **role** dan **type**.
 
 #### Role
-* Bidang/field dapat ditugaskan ke peran Dimensi atau peran Ukur.
+* Field atau bidang dapat ditugaskan ke peran Dimensi atau peran Ukur.
 * Kita akan belajar lebih banyak tentang dimensi dan ukuran dalam pelajaran selanjutnya.
 
 #### Type
@@ -34,13 +34,13 @@ Saat pengguna terhubung ke Tableau, *data fields* dalam dataset mereka secara ot
 
 #### 1. Connect
 
-<![connect](https://raw.githubusercontent.com/tommypratama/tableau/master/images/CIUYQk_wM85zKCyr__Pj5TpGU6Mfk9zn3.png) 
+![connect](https://raw.githubusercontent.com/tommypratama/tableau/master/images/CIUYQk_wM85zKCyr__Pj5TpGU6Mfk9zn3.png) 
 
 Setelah koneksi, Tableau membaca data dan menetapkan tipe data untuk setiap bidang (lihat kotak oranye).
 
 #### 2. Evaluate
 
-<![connect](https://raw.githubusercontent.com/tommypratama/tableau/master/images/evaluate.png) 
+![connect](https://raw.githubusercontent.com/tommypratama/tableau/master/images/evaluate.png) 
 
 Pengguna memverifikasi bahwa Tableau telah menetapkan tipe data dengan benar, dan mereka dapat membuat perubahan pada halaman **Data Source** jika tipe data salah. Mereka juga dapat mengganti nama bidang yang tidak jelas atau salah eja.
 
@@ -48,8 +48,39 @@ Setiap perubahan yang dibuat di Tableau tidak ditulis ke data source asli. Perub
 
 #### 3. Analyze and Share
 
-<![connect](https://raw.githubusercontent.com/tommypratama/tableau/master/images/analyze.png) 
+![connect](https://raw.githubusercontent.com/tommypratama/tableau/master/images/analyze.png) 
 
 Setelah tersambung ke data dan menyesuaikan metadata, pengguna dapat membuka **sheet** untuk mulai membuat charts, menganalisis data, dan membagikan hasilnya.
 
 > **Untuk membaca chart, Anda tidak perlu menjadi ahli dalam database atau spreadsheet. Tetapi dengan sedikit pengetahuan data, Anda akan merasa lebih nyaman di dunia data.**
+
+## A closer look at fields
+
+### Apa itu field?
+
+Fields atau bidang, juga dikenal sebagai kolom, adalah sepotong informasi dari record dalam dataset.
+Misalnya, jika Anda mengumpulkan data tentang berapa kali dalam seminggu seorang komuter memilih moda transportasi yang berbeda, kumpulan data Anda dapat mencakup:
+
+![connect](https://raw.githubusercontent.com/tommypratama/tableau/master/images/Screen%20Shot%202020-02-21%20at%2018.28.55.png) 
+
+**Commuter name**, **Mode**, and **Days per week** adalah semua fields. **Commuter name**, **Mode** adalah `qualitative` fields, sedangkan **Days per week** adalah `quantitative` field.
+
+**Commuter name** dan **Mode** terbatas pada kategori yang relevan. Anda tidak akan memasukkan `apple` sebagai opsi dalam **Mode**, karena itu tidak cocok dengan definisi field.
+
+**Days per week** menggunakan rentang 1-7 daripada anggota categorical. Jika Anda ingin mengumpulkan data pada mode yang tidak digunakan orang, rentang Anda mungkin termasuk 0 juga.
+
+Anda tidak akan memasukkan nilai negatif dalam rentang **Days per week**, karena Anda tidak dapat mengukur perjalanan negatif. Namun, jika Anda mengukur suhu atau laba, Anda bisa memiliki rentang yang menyertakan angka negatif.
+
+Di Tableau, bidang kuantitatif disebut sebagai **Measures**, dan bidang kualitatif disebut sebagai **Dimensions**.
+
+#### Qualitative fields (Dimensions)
+* Menjelaskan atau mengelompokkan data
+* Memberitahu Anda apa, kapan, atau siapa
+* Mengiris data kuantitatif
+
+#### Quantitative fields (Measures)
+* Data numerik
+* Menyediakan pengukuran untuk kategori kualitatif
+* Dapat digunakan dalam perhitungan
+
+> **Dimensions dan measures adalah building blocks dari Tableau charts.**
