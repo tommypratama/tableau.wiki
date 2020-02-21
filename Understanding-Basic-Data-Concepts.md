@@ -102,7 +102,7 @@ Bahkan jika Anda bukan pembuat chart, sebagai konsumen Anda dapat lebih memahami
 
 #### 1. Berapa banyak serangan satwa liar terjadi?
 
-![connect](https://raw.githubusercontent.com/tommypratama/tableau/master/images/create-viz-1.png) 
+![connect](https://raw.githubusercontent.com/tommypratama/tableau/master/images/viz-1.png) 
 
 Pertama, drag *quantitative field* atau *measure*, untuk mencari tahu "berapa banyak?" Kami akan menggunakan `Number of Strikes`. Perhatikan bahwa field ditampilkan di rak `Columns` berwarna hijau.
 
@@ -110,7 +110,7 @@ Tableau membuat **long bar**, dan axis menunjukkan rentang nilai.
 
 #### 2. Berapa banyak satwa liar yang menyerang berdasarkan kategori hewan?
 
-![connect](https://raw.githubusercontent.com/tommypratama/tableau/master/images/create-viz-2.png) 
+![connect](https://raw.githubusercontent.com/tommypratama/tableau/master/images/viz-2.png) 
 
 Kita perlu memasukkan *qualitative fields*, atau *dimensions*, untuk lebih memahami data kita. Jika kita menambahkan dimension `Animal Category`, kita dapat melihat bahwa burung-burung membentuk sebagian besar dari serangan satwa liar.
 
@@ -118,7 +118,7 @@ Bar tunggal terbagi menjadi empat, satu untuk setiap kategori. Bidang dimensi di
 
 #### 3. Burung mana yang paling banyak menyerang binatang liar?
 
-![connect](https://raw.githubusercontent.com/tommypratama/tableau/master/images/create-viz-3.png) 
+![connect](https://raw.githubusercontent.com/tommypratama/tableau/master/images/viz-3.png) 
 
 Pertama, mari kita buat `Animal Category` sebagai filter, dan tambahkan bidang dimensi `Animal Species` untuk melihat lebih dekat pada setiap kategori.
 
@@ -126,7 +126,7 @@ Untuk melihat detail lebih lanjut tentang burung secara khusus, kami memfilter t
 
 #### 4. Spesies burung mana yang dikaitkan dengan biaya tertinggi?
 
-![connect](https://raw.githubusercontent.com/tommypratama/tableau/master/images/create-viz-4.png) 
+![connect](https://raw.githubusercontent.com/tommypratama/tableau/master/images/viz-4.png) 
 
 Kita bisa menambahkan bidang ukuran lain, `Cost: Total $`, k3 `Color` untuk melihat spesies burung mana yang menghasilkan kecelakaan paling mahal.
 
@@ -141,3 +141,9 @@ Sangat menarik bahwa angsa Kanada tidak terlibat dalam jumlah tertinggi dari ser
 Di Tableau, **dimensi** dan **ukuran** bergerak masuk dan keluar tampilan mengubah grafik yang dihasilkan. Ini adalah cara yang berguna untuk melihat berbagai aspek data Anda, dan membantu mengungkap tren dan cerita yang memengaruhi organisasi Anda.
 
 * **Pelajari lebih lanjut** : https://tabsoft.co/dimsmeas
+
+#### Kesimpulan
+
+* **Qualitative** adalah data field yang berisikan keanggotan, contoh: Field dengan nama `Color` memiliki anggota `red`, `yellow`, `green`, `blue`, `orange`. Namun, juga bisa perpaduan angka, `B1`, `B2` dll.
+* **Quantitative** adalah field yang berkaitan dengan data numerik.
+* **Dimensions** adalah Qualitative, sedangkan **Measures** adalah Quantitative
